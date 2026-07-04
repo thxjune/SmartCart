@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  width: 340px;
+  font-family: -apple-system, "SF Pro Text", Helvetica, sans-serif;
+  font-size: 13px;
+  color: #1c1c1e;
+  background: #f6f6f8;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f2f2f4; background: #1c1f24; }
+  header, footer { background: #16191d !important; }
+  .card { background: #23272d !important; }
+  .row + .row { border-top-color: rgba(255,255,255,.08) !important; }
+}
+header {
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 14px; background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+h1 { font-size: 15px; margin: 0; }
+main { padding: 10px 12px; max-height: 420px; overflow-y: auto; }
+.card {
+  background: #fff; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.07);
+}
+.hdr {
+  font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase;
+  opacity: .55; margin-bottom: 6px;
+}
+.verdict { display: flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.ok { background: #30d158; } .caution { background: #ffcc00; } .risk { background: #ff3b30; }
+.reasons { margin: 8px 0 0; padding-left: 16px; }
+.reasons li { margin: 3px 0; opacity: .85; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; }
+.row + .row { border-top: 1px solid rgba(0,0,0,.06); }
+.row .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.price { font-weight: 700; color: #248a3d; flex: none; }
+.row a { color: #0a84ff; text-decoration: none; font-weight: 600; flex: none; }
+.muted { opacity: .55; }
+.flag { color: #c77700; font-size: 12px; flex: none; }
+.linkrow a { display: inline-block; margin: 3px 10px 3px 0; color: #0a84ff; text-decoration: none; }
+footer {
+  padding: 9px 14px; background: #fff; border-top: 1px solid rgba(0,0,0,.08);
+}
+.toggle { display: flex; align-items: center; gap: 7px; cursor: pointer; }
+.chip {
+  display: inline-block; background: #e8f0fe; color: #1a5cc8;
+  border: 1px solid #bcd4f6; border-radius: 12px; padding: 3px 10px;
+  margin: 2px 6px 2px 0; font-weight: 700; font-size: 12px; cursor: pointer;
+}
+@media (prefers-color-scheme: dark) {
+  .chip { background: #23334a; color: #cfe3ff; border-color: #3a5578; }
+}
+.addRow { display: flex; gap: 6px; margin-top: 8px; }
+.addRow input {
+  flex: 1; padding: 5px 8px; border-radius: 7px; font-size: 12px;
+  border: 1px solid rgba(0,0,0,.2);
+}
+.addRow button {
+  padding: 5px 11px; border-radius: 7px; border: none; cursor: pointer;
+  background: #0a84ff; color: #fff; font-weight: 600;
+}

@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# generated Xcode wrapper project (recreate with the converter)
+*-App/
